@@ -5,6 +5,23 @@ Dataset: Banking Customer Churn (20 sample records)
 Tool: MySQL via DB Fiddle
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 NEW — PART 2: ADVANCED ANALYTICS
+
+This project has been extended with a multi-table 
+banking schema (50,000+ transactions) and 8 advanced 
+queries (Q16-Q23) demonstrating window functions, 
+CTEs, multi-table JOINs, and AML structuring detection.
+
+See README_PART2.md for full Part 2 documentation.
+
+Files:
+— 01_schema.sql            (database schema)
+— 02_seed_data.sql         (52,536 rows of seed data)
+— 03_advanced_queries.sql  (8 advanced queries)
+— generate_seed.py         (reproducible data generator)
+— README_PART2.md          (Part 2 documentation)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 PROJECT OVERVIEW
 
@@ -320,4 +337,5 @@ are recommended to the bank:
 Author: Faheed Ibukun Lamid
 Date: April 2026
 Tool: MySQL via DB Fiddle
+
 
